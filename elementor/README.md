@@ -1,6 +1,6 @@
 # Piloto Preparado — página Elementor
 
-`piloto-preparado-elementor.json` é o template da página de vendas com o novo design e as animações.
+`piloto-preparado-pagina-de-vendas.json` é o template da página de vendas com o novo design e as animações.
 
 ## Como importar
 1. WordPress → **Templates → Modelos salvos → Importar modelos** → envie o `.json`.
@@ -17,7 +17,7 @@ Cor de destaque da marca: amarelo `#F0A90B`.
 ## Oferta
 Preço normal: R$ 697 à vista ou parcelado no cartão (as parcelas aparecem no checkout da Hotmart).
 O botão de compra da seção "10 — Oferta e compra" leva para `https://pay.hotmart.com/R103731779J`; os outros botões descem até essa seção (`#checkout`).
-A campanha do Mês do Aviador (até 31/10/2026) foi retirada. O CSS e o JS da contagem regressiva continuam no bloco "00" para uma próxima campanha: basta um widget HTML com `<div class="pp-countdown" data-end="AAAA-MM-DDT23:59:59-03:00">` e a classe `pp-promo` num título para o selo.
+O modelo aparece em "Meus templates" como **"Piloto Preparado — Página de vendas (preço normal R$ 697)"**. Se ainda houver um modelo antigo com o nome "Página com design e animações", ele é a versão do Mês do Aviador: apague-o para não inserir o errado.
 
 ## Como funciona
 - O primeiro bloco, **"00 — Estilos e animações (não apagar)"**, tem um widget HTML com todo o CSS e o JS da página. Ele fica invisível no site.
