@@ -14,9 +14,10 @@ As imagens da primeira dobra foram geradas com IA (Kairogen, modelo Flux 2 Max).
 
 Cor de destaque da marca: amarelo `#F0A90B`.
 
-## Condição do Mês do Aviador
-De R$ 697,00 por R$ 597 à vista ou 12x de R$ 61,74, válida até 31/10/2026 (23h59, horário de Brasília).
-A contagem regressiva some sozinha depois do prazo, mas os textos com o preço continuam na página: depois de 31/10, troque o preço na seção "10 — Oferta e compra", o selo da primeira dobra, a nota da seção "13 — Fechamento", a pergunta do FAQ e o texto da barra fixa (no widget HTML do bloco "00").
+## Oferta
+Preço normal: R$ 697 à vista ou parcelado no cartão (as parcelas aparecem no checkout da Hotmart).
+O botão de compra da seção "10 — Oferta e compra" leva para `https://pay.hotmart.com/R103731779J`; os outros botões descem até essa seção (`#checkout`).
+A campanha do Mês do Aviador (até 31/10/2026) foi retirada. O CSS e o JS da contagem regressiva continuam no bloco "00" para uma próxima campanha: basta um widget HTML com `<div class="pp-countdown" data-end="AAAA-MM-DDT23:59:59-03:00">` e a classe `pp-promo` num título para o selo.
 
 ## Como funciona
 - O primeiro bloco, **"00 — Estilos e animações (não apagar)"**, tem um widget HTML com todo o CSS e o JS da página. Ele fica invisível no site.
